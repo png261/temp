@@ -1,3 +1,4 @@
 AGENT.md
 skills/
 .terraform-runtime/
+.opentofu-runtime/
