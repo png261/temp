@@ -1,7 +1,7 @@
 variable "instance_type" {
   type        = string
-  description = "The type of EC2 instance to launch."
-  default     = "t2.micro"
+  description = "The type of EC2 instance to launch. Defaults to ARM-based t4g.micro."
+  default     = "t4g.micro"
   validation {
     condition     = can(regex("^[a-z][0-9]+\\.[a-z0-9]+", var.instance_type))
     error_message = "Must be a valid EC2 instance type."
